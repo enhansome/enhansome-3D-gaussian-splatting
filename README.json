@@ -21,7 +21,7 @@
                 "open_issues": 722,
                 "owner": "graphdeco-inria",
                 "repo": "gaussian-splatting",
-                "stars": 24585,
+                "stars": 24593,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -49,11 +49,11 @@
                 "id": 672651553,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T18:59:41Z",
-                "open_issues": 280,
+                "last_commit": "2026-11-30T22:21:39Z",
+                "open_issues": 271,
                 "owner": "MrNeRF",
                 "repo": "LichtFeld-Studio",
-                "stars": 4047,
+                "stars": 4055,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -85,7 +85,7 @@
                 "open_issues": 406,
                 "owner": "nerfstudio-project",
                 "repo": "gsplat",
-                "stars": 5980,
+                "stars": 5982,
                 "topics": [
                   "gaussian-splatting"
                 ]
@@ -108,7 +108,7 @@
                 "open_issues": 17,
                 "owner": "WebODM",
                 "repo": "OpenSplat",
-                "stars": 2278,
+                "stars": 2280,
                 "topics": [
                   "3d",
                   "drones",
@@ -136,7 +136,7 @@
                 "open_issues": 38,
                 "owner": "wanmeihuali",
                 "repo": "taichi_3d_gaussian_splatting",
-                "stars": 761,
+                "stars": 760,
                 "topics": [
                   "3d-reconstruction",
                   "3d-rendering",
@@ -266,7 +266,7 @@
                 "open_issues": 8,
                 "owner": "joeyan",
                 "repo": "gaussian_splatting",
-                "stars": 244,
+                "stars": 243,
                 "topics": [
                   "3d-reconstruction",
                   "gaussian-splatting",
@@ -291,7 +291,7 @@
                 "open_issues": 8,
                 "owner": "joeyan",
                 "repo": "gaussian_splatting",
-                "stars": 244,
+                "stars": 243,
                 "topics": [
                   "3d-reconstruction",
                   "gaussian-splatting",
@@ -316,7 +316,7 @@
                 "open_issues": 6,
                 "owner": "WangFeng18",
                 "repo": "3d-gaussian-splatting",
-                "stars": 372,
+                "stars": 371,
                 "topics": [
                   "gaussian-splatting",
                   "nerf",
@@ -342,7 +342,7 @@
                 "open_issues": 3,
                 "owner": "heheyas",
                 "repo": "gaussian_splatting_3d",
-                "stars": 44,
+                "stars": 43,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -405,7 +405,7 @@
                 "open_issues": 5,
                 "owner": "OutofAi",
                 "repo": "2D-Gaussian-Splatting",
-                "stars": 457,
+                "stars": 458,
                 "topics": [
                   "2d-gaussian-splatting",
                   "gaussian-kernel",
@@ -434,7 +434,7 @@
                 "open_issues": 1,
                 "owner": "An-u-rag",
                 "repo": "stylized-gaussian-splatting",
-                "stars": 33,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -476,10 +476,44 @@
                 "open_issues": 1,
                 "owner": "tchauffi",
                 "repo": "metalsplat",
-                "stars": 18,
+                "stars": 19,
                 "topics": []
               },
               "first_seen": "2026-09-12T15:27:00.514Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PERF-GS",
+              "description": "(project page) Python/Slang BSD-3-Clause Fast, cross-vendor & low vram 3DGS trainer",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Fast. Lean. Cross-vendor. Slang-based 3D Gaussian Splatting (3DGS) training in 10 seconds: extensible & efficient differentiable rendering.",
+                "homepage": "https://electronicarts.github.io/perf-gs/",
+                "id": 1453804899,
+                "language": "Python",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-11-30T22:06:11Z",
+                "open_issues": 4,
+                "owner": "electronicarts",
+                "repo": "perf-gs",
+                "stars": 294,
+                "topics": [
+                  "3d-gaussian-splatting",
+                  "3dgs",
+                  "3dgs-acceleration",
+                  "computer-vision",
+                  "d3d12",
+                  "differentiable-rendering",
+                  "gaussian-splatting",
+                  "radiance-field",
+                  "radiance-fields",
+                  "slang",
+                  "slangpy",
+                  "vulkan"
+                ]
+              },
+              "first_seen": "2026-12-01T01:47:13.897Z"
             }
           ],
           "description": null,
@@ -533,7 +567,7 @@
                 "open_issues": 57,
                 "owner": "ziyc",
                 "repo": "drivestudio",
-                "stars": 1298,
+                "stars": 1301,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -554,7 +588,7 @@
                 "open_issues": 32,
                 "owner": "yzslab",
                 "repo": "gaussian-splatting-lightning",
-                "stars": 1113,
+                "stars": 1112,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -575,7 +609,7 @@
                 "open_issues": 3,
                 "owner": "pointrix-project",
                 "repo": "msplat",
-                "stars": 223,
+                "stars": 224,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -647,11 +681,11 @@
                 "id": 19696006,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:20:38Z",
-                "open_issues": 515,
+                "last_commit": "2026-11-30T16:35:59Z",
+                "open_issues": 516,
                 "owner": "playcanvas",
                 "repo": "engine",
-                "stars": 17407,
+                "stars": 17412,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -690,7 +724,7 @@
                 "open_issues": 23,
                 "owner": "aras-p",
                 "repo": "UnityGaussianSplatting",
-                "stars": 3479,
+                "stars": 3478,
                 "topics": [
                   "gaussian-splatting",
                   "unity"
@@ -740,7 +774,7 @@
                 "open_issues": 4,
                 "owner": "ReconWorldLab",
                 "repo": "godot-gaussian-splatting",
-                "stars": 314,
+                "stars": 315,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -792,7 +826,7 @@
                 "open_issues": 17,
                 "owner": "wuyize25",
                 "repo": "gsplat-unity",
-                "stars": 286,
+                "stars": 285,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -846,7 +880,7 @@
                 "open_issues": 37,
                 "owner": "antimatter15",
                 "repo": "splat",
-                "stars": 3094,
+                "stars": 3095,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -867,7 +901,7 @@
                 "open_issues": 94,
                 "owner": "mkkellogg",
                 "repo": "GaussianSplats3D",
-                "stars": 2988,
+                "stars": 2987,
                 "topics": [
                   "3d-gaussian-splatting",
                   "gaussian-splatting",
@@ -895,7 +929,7 @@
                 "open_issues": 43,
                 "owner": "huggingface",
                 "repo": "gsplat.js",
-                "stars": 1676,
+                "stars": 1675,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -958,7 +992,7 @@
                 "open_issues": 9,
                 "owner": "quadjr",
                 "repo": "aframe-gaussian-splatting",
-                "stars": 228,
+                "stars": 227,
                 "topics": [
                   "aframe",
                   "aframe-component",
@@ -1076,10 +1110,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-26T13:13:47Z",
-                "open_issues": 29,
+                "open_issues": 27,
                 "owner": "playcanvas",
                 "repo": "supersplat-viewer",
-                "stars": 639,
+                "stars": 641,
                 "topics": [
                   "3d-gaussian-splatting",
                   "gaussian-splatting",
@@ -1188,7 +1222,7 @@
                 "open_issues": 12,
                 "owner": "Florian-Barthel",
                 "repo": "splatviz",
-                "stars": 1557,
+                "stars": 1556,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -1274,7 +1308,7 @@
                 "open_issues": 3,
                 "owner": "jaesung-cs",
                 "repo": "vkgs",
-                "stars": 165,
+                "stars": 166,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -1413,7 +1447,7 @@
                 "open_issues": 10,
                 "owner": "Kiri-Innovation",
                 "repo": "3dgs-render-blender-addon",
-                "stars": 1280,
+                "stars": 1281,
                 "topics": [
                   "3d",
                   "3dgs",
@@ -1464,7 +1498,7 @@
                 "open_issues": 8,
                 "owner": "laanlabs",
                 "repo": "metal-splats",
-                "stars": 365,
+                "stars": 367,
                 "topics": [
                   "3d",
                   "3d-reconstruction",
@@ -1513,7 +1547,7 @@
                 "open_issues": 7,
                 "owner": "hyperlogic",
                 "repo": "splatapult",
-                "stars": 236,
+                "stars": 237,
                 "topics": [
                   "3d-gaussian-splat",
                   "3d-gaussian-splatting",
@@ -1636,8 +1670,8 @@
                 "id": 905829672,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:21:04Z",
-                "open_issues": 26,
+                "last_commit": "2026-11-30T09:04:40Z",
+                "open_issues": 23,
                 "owner": "playcanvas",
                 "repo": "splat-transform",
                 "stars": 1456,
@@ -1771,7 +1805,7 @@
                 "id": 796486918,
                 "language": "Go",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T14:06:22Z",
+                "last_commit": "2026-11-30T08:12:41Z",
                 "open_issues": 2,
                 "owner": "gotoeasy",
                 "repo": "gsbox",
@@ -1998,11 +2032,11 @@
                 "id": 707265118,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:42:00Z",
-                "open_issues": 119,
+                "last_commit": "2026-11-30T11:13:24Z",
+                "open_issues": 118,
                 "owner": "playcanvas",
                 "repo": "supersplat",
-                "stars": 10748,
+                "stars": 10754,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -2057,7 +2091,7 @@
                 "open_issues": 3,
                 "owner": "Fraunhofer-IIS",
                 "repo": "camorph",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:12:48.083Z"
@@ -2091,7 +2125,7 @@
                 "open_issues": 94,
                 "owner": "mkkellogg",
                 "repo": "GaussianSplats3D",
-                "stars": 2988,
+                "stars": 2987,
                 "topics": [
                   "3d-gaussian-splatting",
                   "gaussian-splatting",
@@ -2119,7 +2153,7 @@
                 "open_issues": 0,
                 "owner": "kwea123",
                 "repo": "gaussian_splatting_notes",
-                "stars": 606,
+                "stars": 605,
                 "topics": [
                   "cuda",
                   "gaussian-splatting"
@@ -2143,7 +2177,7 @@
                 "open_issues": 8,
                 "owner": "joeyan",
                 "repo": "gaussian_splatting",
-                "stars": 244,
+                "stars": 243,
                 "topics": [
                   "3d-reconstruction",
                   "gaussian-splatting",
@@ -2192,11 +2226,11 @@
                 "id": 672651553,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T18:59:41Z",
-                "open_issues": 280,
+                "last_commit": "2026-11-30T22:21:39Z",
+                "open_issues": 271,
                 "owner": "MrNeRF",
                 "repo": "LichtFeld-Studio",
-                "stars": 4047,
+                "stars": 4055,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -2222,7 +2256,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:22:40.956Z",
+    "last_updated": "2026-12-01T01:47:13.897Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.",
@@ -2230,11 +2264,11 @@
       "id": 705222810,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-25T08:58:37Z",
+      "last_commit": "2026-11-30T15:47:55Z",
       "open_issues": 11,
       "owner": "MrNeRF",
       "repo": "awesome-3D-gaussian-splatting",
-      "stars": 9021,
+      "stars": 9020,
       "topics": [
         "3d-gaussian-splatting",
         "3dgs",
@@ -2243,7 +2277,7 @@
         "neural-rendering"
       ]
     },
-    "original_repository_sha": "118101b8351453e3713af47b5fb0d71a7dba2627",
+    "original_repository_sha": "86f926568c6c4e102acfef4ef3fd4003cacfa800",
     "enhanced_repository": "enhansome/enhansome-3D-gaussian-splatting",
     "enhanced_repository_description": null,
     "title": "Awesome 3D Gaussian Splatting with stars"
